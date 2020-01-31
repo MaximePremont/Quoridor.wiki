@@ -5,14 +5,14 @@ Première liste basique des choses à faire :
 * Affichage fenêtre
 1. Fonction update de la fenêtre
 * Génération image
-** Gen plateau de base
-** Gen pion
-** Gen barrières
-** Gen sélection
+1. Gen plateau de base
+2. Gen pion
+3. Gen barrières
+4. Gen sélection
 * Gestion logique
-** Coordonnées pion
-** Coordonnées barrières
-** Coordonnées sélection
+1. Coordonnées pion
+2. Coordonnées barrières
+3. Coordonnées sélection
 * Système
-** Calcul chemin vers l'arrivée ( blocage si pas de chemin )
+1. Calcul chemin vers l'arrivée ( blocage si pas de chemin )
 * IA
