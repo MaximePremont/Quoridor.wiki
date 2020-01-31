@@ -3,7 +3,7 @@
 Création du projet git, rédaction du README et mise en place du cahier de bord ( ici ! ).  
 Première liste basique des choses à faire :
 * Affichage fenêtre
-** Fonction update de la fenêtre
+1. Fonction update de la fenêtre
 * Génération image
 ** Gen plateau de base
 ** Gen pion
