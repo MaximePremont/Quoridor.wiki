@@ -7,7 +7,8 @@ Ajout des règles du jeu au début du carnet de bord.
 Choses à faire :
 * Mettre à jour les valeurs des pions pour que ce soit des coordonnées
 * Fonction de test "ce pion est-t-il sur telle case ?"
-* Fonction de test "Y a-t-il une barrière ici ?"  
+* Fonction de test "Y a-t-il une barrière ici ?"
+* Créer un ficher texte ( a ajouter sur git ) des différents algorithmes.  
 Logique : Un pion peut se déplacer sur les cases impaires, et les barrières peuvent se placer sur les cases paire. En conséquence, on peut vérifier le possibilité d'un mouvement de pion en regardant la case paire d'à côté dans le sens du mouvement.
 Fonction qui pourrait donner 0 pas de pion, 1 pion joueur 1, 2 pion joueur 2 présent.
 
