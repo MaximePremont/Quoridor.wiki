@@ -4,6 +4,12 @@ Le quoridor est un jeu de plateau d'ont le but est d'atteindre l'autre côté du
 ### 07/02/2020 :
 Pistes de fonctionnement : création d'une matrice de 18 par 18 ( notre plateau est composé de 9 sur 9 cases mais il faut prendre en compte les barrières ).  
 Ajout des règles du jeu au début du carnet de bord.  
+Choses à faire :
+* Mettre à jour les valeurs des pions pour que ce soit des coordonnées
+* Fonction de test "ce pion est-t-il sur telle case ?"
+* Fonction de test "Y a-t-il une barrière ici ?"
+Logique : Un pion peut se déplacer sur les cases impaires, et les barrières peuvent se placer sur les cases paire. En conséquence, on peut vérifier le possibilité d'un mouvement de pion en regardant la case paire d'à côté dans le sens du mouvement.
+* Fonction qui pourrait donner 0 pas de pion, 1 pion joueur 1, 2 pion joueur 2 présent.
 
 ### 31/01/2020 :
 Création du projet git, rédaction du README et mise en place du cahier de bord ( ici ! ).  
