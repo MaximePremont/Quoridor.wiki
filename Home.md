@@ -2,7 +2,8 @@
 Le quoridor est un jeu de plateau d'ont le but est d'atteindre l'autre côté du plateau de 9x9 cases avant sont adversaire. Les deux joueurs jouent tour à tour et choisissent entre avancer d'une case ( pas de déplacements diagonnaux ) ou poser une barrière pour bloquer l'autre joueur ( un chemin doit toujours être possible ). Chaque joueur ne dispose cependant que de 10 barrières.
 
 ### 14/02/2020 : 
-Création des fonctions de bases "pion_present", "barrire_presente" et "creer_matrice" en python [VOIR CODE](https://github.com/MaximePremont/Quoridor/blob/master/Quoridor.py).
+Création des fonctions de bases "pion_present", "barrire_presente" et "creer_matrice" en python [VOIR CODE](https://github.com/MaximePremont/Quoridor/blob/master/Quoridor.py). Travail sur la création d'une fenêtre affichant l'image avec Tekinter et PIL.  
+Première répartition du travail : Travail sur la génération de l'image de base ( Killian ), travail sur la création de fenêtre et la logique d'affichage ( Maxime ).
 
 ### 07/02/2020 :
 Pistes de fonctionnement : création d'une matrice de 17 par 17 ( notre plateau est composé de 9 sur 9 cases mais il faut prendre en compte les barrières ).  
