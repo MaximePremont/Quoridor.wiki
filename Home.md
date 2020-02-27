@@ -1,5 +1,9 @@
 # Gestion de projet : Quoridor
-Le quoridor est un jeu de plateau d'ont le but est d'atteindre l'autre côté du plateau de 9x9 cases avant sont adversaire. Les deux joueurs jouent tour à tour et choisissent entre avancer d'une case ( pas de déplacements diagonnaux ) ou poser une barrière pour bloquer l'autre joueur ( un chemin doit toujours être possible ). Chaque joueur ne dispose cependant que de 10 barrières.
+Le quoridor est un jeu de plateau d'ont le but est d'atteindre l'autre côté du plateau de 9x9 cases avant sont adversaire. Les deux joueurs jouent tour à tour et choisissent entre avancer d'une case ( pas de déplacements diagonnaux ) ou poser une barrière pour bloquer l'autre joueur ( un chemin doit toujours être possible ). Chaque joueur ne dispose cependant que de 10 barrières.  
+ 
+### 27/02/2020 :   
+Recherche sur l'utilisation des touches de clavier (avec tkinter) et création du début de la fonction clavier (Killian)   
+   
 ### 21/02/2020 :  
 Création complète des fonctions de génération du plateau avec les pions, la case sélectionnée et les barrières.  
 [VOIR CODE](https://github.com/MaximePremont/Quoridor/blob/master/Quoridor.py)
