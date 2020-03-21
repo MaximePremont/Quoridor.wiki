@@ -1,6 +1,13 @@
 # Gestion de projet : Quoridor
 Le quoridor est un jeu de plateau d'ont le but est d'atteindre l'autre côté du plateau de 9x9 cases avant sont adversaire. Les deux joueurs jouent tour à tour et choisissent entre avancer d'une case ( pas de déplacements diagonaux ) ou poser une barrière pour bloquer l'autre joueur ( un chemin doit toujours être possible ). Chaque joueur ne dispose cependant que de 10 barrières.  
    
+### 21/03/2020 :   
+[Maxime] Travail sur l'affichage de l'image du jeu avec Tekinter, suivant de nombreux tests il semble que la librairie "PIL" ne soit pas forcément utile pour l'affichage mais elle sera peut être nécessaire pour redimensionner l'image en raison de la petite taille de l'image sur la fenêtre.
+Travail sur la conversion de P3 à P6, qui ne fonctionne toujours pas pour le moment, l'image apparaît comme "décalée".
+![](https://image.noelshack.com/fichiers/2020/12/6/1584789015-capture.png)   
+![](https://image.noelshack.com/fichiers/2020/12/6/1584789084-capture.png)   
+[VOIR CODE IMAGE](https://github.com/MaximePremont/Quoridor/blob/master/Fenetre.py)
+   
 ### 13/03/2020 :    
 [Killian] Travail sur les fonctions de déplacement de la sélection de la case, de l’algorithme, et création d'une fonction pour vérifier que des barrière sont toujours présentes et les décompter.   
    
