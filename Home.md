@@ -8,7 +8,7 @@ Organisation et clarification du projet.
 ### 21/03/2020 :   
 [Maxime] Travail sur l'affichage de l'image du jeu avec Tkinter, suivant de nombreux tests il semble que la librairie "PIL" ne soit pas forcément utile pour l'affichage mais elle sera peut être nécessaire pour redimensionner l'image en raison de la petite taille de l'image sur la fenêtre.
 Travail sur la conversion de P3 à P6, qui ne fonctionne toujours pas pour le moment, l'image apparaît comme "décalée".
-![](https://image.noelshack.com/fichiers/2020/12/6/1584789015-capture.png)   
+![](https://image.noelshack.com/fichiers/2020/12/6/1584789015-capture.png)
 ![](https://image.noelshack.com/fichiers/2020/12/6/1584789084-capture.png)   
 [VOIR CODE IMAGE](https://github.com/MaximePremont/Quoridor/blob/master/Fenetre.py)
    
