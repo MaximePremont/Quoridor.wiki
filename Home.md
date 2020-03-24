@@ -3,7 +3,10 @@ Le quoridor est un jeu de plateau d'ont le but est d'atteindre l'autre côté du
    
 ### 22/03/2020 :   
 [Maxime] La conversion d'image de P3 à P6 fonctionne désormais parfaitement et l'image affichée sur la fenêtre est de bonne taille. Il n'y à aussi plus besoins de "PIL" pour fonctionner.   
-Organisation et clarification du projet.
+Organisation et clarification du projet.   
+
+### 24/03/2020 :    
+Travail de mise en commun, fin des directions pour le clavier, fenêtre terminé avec bouton et message. Organisation du projet   
    
 ### 21/03/2020 :   
 [Maxime] Travail sur l'affichage de l'image du jeu avec Tkinter, suivant de nombreux tests il semble que la librairie "PIL" ne soit pas forcément utile pour l'affichage mais elle sera peut être nécessaire pour redimensionner l'image en raison de la petite taille de l'image sur la fenêtre.
