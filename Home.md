@@ -1,6 +1,11 @@
 # Gestion de projet : Quoridor
 Le quoridor est un jeu de plateau d'ont le but est d'atteindre l'autre côté du plateau de 9x9 cases avant sont adversaire. Les deux joueurs jouent tour à tour et choisissent entre avancer d'une case ( pas de déplacements diagonaux ) ou poser une barrière pour bloquer l'autre joueur ( un chemin doit toujours être possible ). Chaque joueur ne dispose cependant que de 10 barrières.  
    
+### 27/03/2020 :   
+[Maxime] Création d'un fichier de variables globales pour une simplification du code et une meilleure organisation.   
+Travail sur les entrée claviers, les boutons et les messages qui apparaissent sur la fenêtre.   
+Travail sur la fonction principale et le déroulement de la partie.
+   
 ### 24/03/2020 :    
 Travail de mise en commun, fin des directions pour le clavier, fenêtre terminé avec bouton et message. Organisation du projet   
    
