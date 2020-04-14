@@ -2,7 +2,7 @@
 Le quoridor est un jeu de plateau d'ont le but est d'atteindre l'autre côté du plateau de 9x9 cases avant sont adversaire. Les deux joueurs jouent tour à tour et choisissent entre avancer d'une case ( pas de déplacements diagonaux ) ou poser une barrière pour bloquer l'autre joueur ( un chemin doit toujours être possible ). Chaque joueur ne dispose cependant que de 10 barrières.   
    
 ### 14/04/2020 :    
-[Killian] Recherche sur la mise en réseau sur le site openclassrooms pour faire une partie joueur vs joueur en réseau.  
+[Killian] Recherche sur la mise en réseau sur le site openclassrooms pour faire une partie joueur vs joueur en réseau. Et création du début du site web de présentation en html. 
    
 ### 27/03/2020 :   
 [Maxime] Création d'un fichier de variables globales pour une simplification du code et une meilleure organisation.   
